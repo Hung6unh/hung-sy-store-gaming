@@ -1,0 +1,6 @@
+{
+  "name": "Hùng Sỹ PC & Laptop",
+  "description": "Hệ thống bán PC, Laptop gaming và linh kiện máy tính tích hợp tư vấn AI chuyên nghiệp 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
